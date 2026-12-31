@@ -1,0 +1,19 @@
+{
+ "epochs": 50,
+ "best_epoch": 49,
+ "batch": 24,
+ "lr": 0.002,
+ "weight_decay": 0.1,
+ "strong_g": 1.0,
+ "strong_repeat": 3,
+ "seed": 0,
+ "loss_weights": {
+  "time": 0.4,
+  "freq": 1.0,
+  "peak": 0.25,
+  "band": 0.2
+ },
+ "training_pairs": 123972,
+ "validation_pairs": 18697,
+ "parameters": 7127261
+}

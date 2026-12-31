@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+training/runs/
+example/my_record.txt
+example/my_surface_motion.txt

@@ -1,0 +1,17 @@
+# Creates a Python environment with everything that the example and the training code need:
+#
+#   conda env create -f environment.yml
+#   conda activate siteresponse
+#
+name: siteresponse
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python >=3.11
+  - pytorch >=2.3
+  - numpy >=1.26
+  - scipy >=1.11
+  - h5py >=3.10
+  - matplotlib-base >=3.8
+  - jupyterlab >=4       # only for the example notebook

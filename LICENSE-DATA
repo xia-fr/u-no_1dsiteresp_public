@@ -1,0 +1,35 @@
+License for the trained weights and the sample motions
+======================================================
+
+These two files are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0):
+
+  model/weights.pt
+  example/sample_motions.h5
+
+You may share and adapt them, also commercially, if you give appropriate
+credit, link to the license, and say if you made changes.
+
+  Summary:    https://creativecommons.org/licenses/by/4.0/
+  Full text:  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Credit
+------
+
+  Weights and surface motions:
+    Xia, F., G. Lavrentiadis, and D. Asimaki. A Data-Driven Nonlinear Site
+    Response Module for Accelerated Ground-Motion Simulation: Application to
+    the San Francisco Bay Area. Submitted to the Bulletin of the Seismological
+    Society of America.
+
+  Rock motions, adapted from the ground motion database of:
+    Shi, J. (2019). Improving site response analysis for earthquake ground
+    motion modeling. PhD thesis, California Institute of Technology.
+    The database was made with the SCEC Broadband Platform v17.3.0
+    (Graves-Pitarka method).
+    Change made: the effect of the soft layers in the upper 20 m of the
+    simulation's velocity profile was removed, so that the motions represent
+    outcropping rock with a shear-wave velocity of 1000 m/s.
+
+All other files in this repository are licensed under the BSD 3-Clause License
+in the file LICENSE.
